@@ -1,0 +1,324 @@
+* {
+    padding: 0;
+    margin: auto;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-image: url(bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    padding: 10px;
+    height: 50px;
+    border-bottom: none;
+}
+
+.logo {
+    display: flex;
+    gap: 10px;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+}
+
+
+
+.logo h3 {
+    font-size: 20px;
+    font-family: 'Gabarito';
+    font-weight: 700;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-size: 16px;
+    text-decoration: none;
+    font-family: 'Gabarito';
+    color: white;
+}
+
+.nav-links li {
+    list-style: none;
+}
+
+.nav-links a:hover {
+    color: brown;
+}
+
+.nav-links a:active {
+    text-decoration: underline;
+}
+
+.h-content {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.hero-section {
+    background-image: url(bg.jpg);
+    height: 75vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.menu-toggle i {
+    font-size: 30px;
+    color: white;
+    border: 1px solid;
+    border-radius: 5px;
+    padding: 5px;
+    display: none;
+}
+
+.h-left {
+    justify-items: center;
+    align-content: center;
+    width: 50%;
+    height: 250px;
+    padding-top: 20px;
+}
+
+.h-left h3 {
+    color: white;
+    font-size: 3em;
+    font-family: 'lexend';
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.h-left p {
+    color: white;
+    font-size: 1em;
+    font-family: 'Raleway';
+    font-weight: 300;
+}
+
+.h-right img {
+    width: 550px;
+    height: 550px;
+}
+
+.btn {
+    padding: 10px 10px 10px 10px;
+    margin-top: 20px;
+    font-family: 'Raleway';
+    background-color: rgb(4, 137, 121);
+    border: none;
+    border-radius: 5px;
+}
+
+.c-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.card1 {
+    display: flex;
+    gap: 5px;
+    width: auto;
+    height: 120;
+    padding: 10px;
+    background-color: #b3cfe5;
+    border-radius: 2px;
+}
+
+ i {
+    font-size: 23px;
+    color: #0a1931;
+}
+
+.icon {
+    border: 1px solid;
+    border-radius: 100px;
+    padding: 5px;
+    background-color: white;
+}
+
+.card2 {
+    display: flex;
+    gap: 5px;
+    width: auto;
+    height: 120;
+    padding: 10px;
+    background-color: rgba(54, 11, 68, 0.722);
+    border-radius: 2px;
+}
+
+.card3 {
+    display: flex;
+    gap: 5px;
+    width: auto;
+    height: 120;
+    padding: 10px;
+    background-color: rgb(6, 142, 15);
+    border-radius: 2px;
+}
+
+.card1 p {
+    text-align: left;
+    font-family: 'Raleway';
+    color: #0a1931;
+}
+
+.card1 h3 {
+    font-family: 'lexend';
+    color: #0a1931;
+    
+}
+
+.card2 h3 {
+    color: white;
+    font-family: 'lexend';
+}
+
+.card2 p {
+    color: white;
+    font-family: 'Raleway';
+}
+
+.card3 h3 {
+    color: white;
+    font-family: 'lexend';
+}
+
+.card3 p {
+    color: white;
+    font-family: 'Raleway';
+}
+
+.c-section {
+    background-image: url(bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: auto;
+    padding: 10px;
+}
+
+@media(max-width: 768px) {
+    .nav-links {
+        position: absolute;
+        right: 0;
+        top: 60px;
+        background-color: #0a1931;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        display: none;
+    }
+
+    .nav-links li {
+        margin: 15px 0;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .navbar{
+        width: 90%;
+    }
+
+    .logo {
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .h-content{
+        flex-direction: column-reverse;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: auto;
+    
+    }
+
+    .h-right img {
+        width: 120px;
+        height: 120px;
+    ;
+    }
+
+    .h-left h3 {
+        font-size: 1em;
+        text-align: center;
+    }
+
+    .h-left p {
+        text-align: center;
+        width: 100%;
+        height: auto;
+    }
+
+    .c-content{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .card1 {
+        width: auto;
+        height: auto;
+        padding: 10px;
+        width: 80%;
+    }
+
+    .card1 p{
+        font-size: 12px;
+    }
+
+    .card1 h3 {
+        font-size: 14px;
+    }
+
+    .card2 {
+        width: auto;
+        height: auto;
+        padding: 10px;
+        width: 80%;
+    }
+
+    .card2 p{
+        font-size: 12px;
+    }
+
+    .card2 h3 {
+        font-size: 12px;
+    }
+
+    .card3 {
+        width: 80%;
+        height: auto;
+        padding: 10px;
+    }
+
+    .card3 p{
+        font-size: 12px;
+    }
+
+    .c-section {
+        width: 90%;
+    }
+
+
+}

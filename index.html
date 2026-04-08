@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MINDMILL</title>
+    <link rel="Stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Gabarito:wght@400..900&family=Lexend:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Righteous&display=swap" rel="stylesheet">
+<link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+</head>
+<body>
+    <div class="main">
+        <div class="navbar">
+            <div class="logo">
+                <img src="logo.png">
+                <h3>MINDMILL</h3></h3>
+            </div>
+            <div class="nav-links" id="javam">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">E-Books</a></li>
+            </div>
+            <div class="menu-toggle" id="same">
+                <i class="ri-menu-line"></i>
+            </div>
+        </div>
+        <script>
+            const menuToggle = document.getElementById('same');
+            const navLinks = document.getElementById('javam');
+            menuToggle.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+            });
+
+        </script>
+        <!--main content-->
+        <div class="hero-section">
+            <div class="h-content">
+                <div class="h-left">
+                    <h3>"Take control of your financial future"</h3>
+                    <p>Discover Proven stratagies to build wealth, manage your money wisely, and achieve true financial
+                        independence. start your journey to freedom today.
+                    </p>
+                    <button class="btn">Get started Now</button>
+                </div>
+                <div class="h-right">
+                    <img src="jim.png">
+                </div>
+            </div>
+        </div>
+
+        <div class="c-section">
+            <div class="c-content">
+                <div class="card1">
+                    <div class="icon">
+                        <i class="ri-git-repository-fill"></i>
+                    </div>
+                    <div class="text">
+                        <h3>FREE E-BOOK</h3>
+                        <p>6 proven ways to make money online even as a beginner</p>
+                    </div>
+                </div>
+                <div class="card2">
+                    <div class="icon">
+                        <i class="ri-team-line"></i>
+                    </div>
+                    <div class="text">
+                        <h3>JOIN MY COMMUNITY</h3>
+                        <p>Join my WhatsApp community for more update on daily basis</p>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="icon">
+                        <i class="ri-whatsapp-line"></i>
+                    </div>
+                    <div class="text">
+                        <h3>MESSAGE ME</h3>
+                        <p>send me a message on WhatsApp</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
